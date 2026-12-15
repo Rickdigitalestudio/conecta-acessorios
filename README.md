@@ -1,22 +1,21 @@
-# Conecta Acessórios — loja conceito
+# Conecta Acessórios — Site 3D 360° com scroll
 
-Loja **mobile-first azul/preto de acessórios tech e casa inteligente**, inspirada nas referências 0029 + 0033 do plano de sites do Estúdio Rick Digital. Marca, textos, produtos e preços são próprios e de **demonstração** (conceito/modelo).
+Conecta Acessórios em 3D 360°: loja de acessórios tech e casa inteligente, com vitrine filtrável, busca, monte seu kit com desconto e sacola funcional. Projeto do Estúdio Rick Digital — Sites que Vendem.
 
-**URL prevista:** https://rickdigitalestudio.github.io/conecta-acessorios/
+**🔗 Site ao vivo:** https://rickdigitalestudio.github.io/conecta-acessorios/
 
-## O que funciona
-- Hero com mockup de telemóvel (loja em miniatura, relógio real) com tilt 3D, brilho e chips flutuantes
-- Categorias clicáveis (carga/áudio/casa inteligente/proteção) que filtram a vitrine
-- Vitrine de 8 acessórios demo com filtros, busca sem acento e ordenação por preço
-- **Monte seu kit**: escolher 3+ itens aplica 15% off demo com barra de progresso e total ao vivo; o kit entra na sacola já com desconto
-- Cenas de casa inteligente demo (cinema/foco/festa/boa noite) que mudam o painel
-- Sacola lateral (gaveta): quantidades, remover, frete demo (grátis acima de R$ 199) e total; finalizar pelo WhatsApp (11) 98942-6415 com resumo
-- Premium: tilt nos cards, shine, reveal ao rolar, parallax leve; respeita `prefers-reduced-motion` e desliga tilt em touch
+## A experiência
 
-## Estrutura
-- `index.html` — ficheiro único autocontido (CSS+JS inline, produtos em SVG, sem imagens externas)
-- `cover.svg` — capa 1200×630 (og:image / card do portfólio)
-- `sitemap.xml`, `robots.txt`
+Diorama 3D em corte atrás de toda a página: arraste para girar 360°, role a página e a câmera voa para o ponto certo de cada seção. Hotspots numerados, pontinhos de navegação, barra de progresso e Tour 3D guiado — tudo pensado primeiro para o celular.
 
-Conceito criado pelo **Estúdio Rick Digital — Sites que Vendem**.
-Portfólio: https://rickdigitalestudio.github.io/profissional-rickdutra/
+## Recursos
+
+8 acessórios tech, kit com 15% off e cenas da casa conectada. Conteúdo preservado do site original, com painéis bem opacos para leitura em qualquer ângulo da câmera.
+
+## Tecnologia
+
+HTML, CSS e JavaScript com Three.js (WebGL), SEO técnico completo (canonical, Open Graph, Twitter Cards, JSON-LD, robots.txt e sitemap.xml) e fallback fotográfico se o WebGL não estiver disponível.
+
+---
+
+Criado pelo **Estúdio Rick Digital — Sites que Vendem** · WhatsApp [(11) 98942-6415](https://wa.me/5511989426415) · [Portfólio](https://rickdigitalestudio.github.io/profissional-rickdutra/)
